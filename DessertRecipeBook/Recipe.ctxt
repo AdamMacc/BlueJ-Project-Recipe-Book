@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Recipe
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Recipe\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=title\ cookingTime\ servings\ type\ tag
+comment1.target=Recipe(java.lang.String,\ int,\ int,\ RecipeType,\ Tag)
+comment2.params=ingredient
+comment2.target=void\ addIngredient(Ingredient)
+comment3.params=step
+comment3.target=void\ addStep(Step)
+comment4.params=
+comment4.target=java.lang.String\ getTitle()
+comment5.params=
+comment5.target=double\ getRating()
+comment6.params=rating
+comment6.target=void\ setRating(double)
+comment7.params=servings
+comment7.target=void\ setServings(int)
+comment8.params=
+comment8.target=void\ printRecipe()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10
